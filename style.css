@@ -1,0 +1,502 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+/* banner css */
+.banner
+{
+    width: 100%;
+    /* covering the whole view port */
+    height: 100vh;
+    background-color: gray;
+    /* background images property or we can also add link */
+    background-image: url('./images/banner1.png');
+    background-repeat: no-repeat;        /* prevents image from repeating */
+    background-size: cover;              /* makes the image cover entire area */
+    background-position: center;         /* centers the image nicely */
+    display: flex;
+    flex-direction: column;
+}
+
+.header
+{
+    width: 100%;
+    height: 50px;
+    /* background-color: red; */
+    /* from top button 0px but from left right 10% padding */
+    padding: 0px 15%;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+
+.logo
+{
+    width: 10%;
+    height: 50px;
+    /* background-color: yellow; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-text
+{
+    width: 80%;
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+.nav
+{
+    width: 45%;
+    height: 50px;
+    /* background-color: blue; */
+}
+
+.nav-links
+{
+    /* exctly width as the parent nav */
+    width: 100%;
+    height: 50px;
+    /* background-color: yellow; */
+    list-style-type:none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: "Cormorant Garamond", serif;
+    font-weight: bold;
+}
+
+.nav-link
+{
+    /* 5px from top buttom and 10px from left right  */
+    padding: 5px 10px;
+    transition: .3sec;
+}
+
+.nav-link:hover
+{
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+/* banner details  */
+.banner-details
+{
+    width: 100%;
+    /* background-color: white; */
+    padding: 20px 15%;
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    /* it always works in crosses */
+    align-items: center;
+    row-gap: 50px;
+}
+
+.badge
+{
+    /* whatever the content it only covers it */
+    width: max-content;
+    padding: 25px 30px;
+    background-color: lightgray;
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 20px;
+    border-radius: 10px;
+}
+
+.banner-heading
+{
+    font-size: 60px;
+    font-family: "Cormorant Garamond", serif;
+    color: white;
+}
+
+.btn
+{
+    /* 10px from top buttom and 20px from left right */
+    padding: 7px 10px;
+    font-size: 15px;
+    background-color: black;
+    color: white;
+    border: 1px solid black;
+    cursor: pointer;
+}
+
+.booking
+{
+    width: 80%;
+    padding: 10px 20px;
+    background-color: rgba(255, 255, 255, .7);
+    display: flex;
+    column-gap: 15px;
+}
+
+.inp
+{
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    font-family: "Cormorant Garamond", serif;
+    font-size: bold;
+    row-gap: 3px;
+    justify-content: flex-end;
+}
+
+input
+{
+    height: 20px;
+    text-indent: 10px;
+    font-size: 15px;
+    font-size: bold;
+}
+
+.book-btn
+{
+    padding: 2px 0px;
+}
+
+/* about css */
+.about
+{
+    width: 100%;
+    padding: 30px 10%;
+    background-color: white;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 30px;
+    font-weight: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    row-gap: 20px;
+}
+
+.highlight
+{
+    font-weight: bolder;
+    font-size: 35px;
+}
+.icon
+{
+    font-size: 40px;
+    color: #6b99c0;
+}
+
+/* rooms css */
+.rooms
+{
+    width: 100%;
+    padding: 40px 15%;
+    /* background-color: gray; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.section-title
+{
+    font-size: 30px;
+}
+
+.rooms-area
+{
+    width: 100%;
+    padding: 20px 5px;
+    /* background-color: red; */
+    margin-top: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 5%;
+    row-gap: 100px;
+}
+
+.room
+{
+    width: 30%;
+    background-color: white;
+}
+
+.room-img
+{
+    height: 280px;
+    width: 100%;
+    /* background-color: yellow; */
+    overflow: hidden;
+}
+
+.room-image
+{
+    width: 100%;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.room-image:hover
+{
+    transform: scale(1.5);
+}
+
+.room-details
+{
+    /* background-color: whitesmoke; */
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    row-gap: 10px;
+}
+
+.rm
+{
+    margin-top: -90px;
+}
+
+/* subscribe css */
+.subscribe
+{
+    width: 100%;
+    padding: 50px 15%;
+    /* background-color: red; */
+    display: flex;
+    justify-content: space-between;
+}
+
+.sub-text
+{
+    width: 30%;
+    padding: 20px;
+    /* background-color: skyblue; */
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+}
+
+.logo2
+{
+    width: 50%;
+    /* background-color: yellow; */
+    font-family: "Cormorant Garamond", serif;
+}
+
+.sub-area
+{
+    width: 35%;
+    padding: 20px;
+    /* background-color: green; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-family: "Cormorant Garamond", serif;
+    row-gap: 10px;
+}
+
+.sub-inp
+{
+    width: 70%;
+    height: 50px;
+}
+
+/* food section css */
+
+.food
+{
+    width: 100%;
+    height: 90vh;
+    padding: 50px 15%;
+    background-color: #ffffff;
+    background-image:url(./images/res1.webp);
+    background-repeat: no-repeat;
+    background-position:center;
+}
+
+.food-details
+{
+    width: 60%;
+    padding: 50px;
+    /* background-color: red; */
+    font-family: "Cormorant Garamond", serif;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    row-gap: 15px;
+}
+
+.section-header
+{
+    font-size: 45px;
+}
+.premium
+{
+    width: 100%;
+    padding: 50px 15%;
+    background-color: #f9f9f9;
+    font-family: "Cormorant Garamond", serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.prooms-area
+{
+    width: 100%;
+    height: 500px;
+    /* background-color: green; */
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.proom-img
+{
+    width: 35%;
+    height: 500px;
+    /* background-color: yellow; */
+    overflow: hidden;
+}
+
+.proom-boxes
+{
+    width: 60%;
+    height: 500px;
+    /* background-color: skyblue; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.proom-image
+{
+    width: 100%;
+}
+
+.proom-box
+{
+    width: 100%;
+    padding: 20px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    row-gap: 15px;
+}
+
+
+/* gallery css */
+
+.gallery
+{
+    width: 100%;
+    padding: 50px 15%;
+    background-color: black;
+}
+
+/* for gallery css */
+
+.gall-img
+{
+    width: 33%;
+    cursor: pointer;
+    transition: .3s;
+    opacity: .5;
+}
+
+.gall-img:hover
+{
+    opacity: 1;
+}
+
+/* For Footer */
+.fotter{
+    background-color: #111;
+}
+
+.footerContainer{
+    width: 100%;
+    padding: 70px 30px 20px;
+}
+
+.socialIcons{
+    display: flex;
+    justify-content: center;
+}
+
+.socialIcons a{
+    text-decoration: none;
+    padding: 10px;
+    background-color: white;
+    margin: 10px;
+    border-radius: 50px;
+}
+
+.socialIcons a i{
+    font-size: 2em;
+    color: black;
+    opacity: 0.9;
+}
+
+/* Hover Effect on Social Media Icons  */
+
+.socialIcons a:hover{
+    background-color: #111;
+    transition: 0.5s;
+}
+.socialIcons a:hover i{
+    color: white;
+    transition: 0.5s;
+}
+
+.footerNav{
+    margin: 30px 0;
+}
+
+.footerNav ul{
+    display: flex;
+    justify-content: center;
+    list-style-type: none;
+}
+.footerNav ul li a{
+    color: black;
+    margin: 20px;
+    text-decoration: none;
+    font-size: 1.3em;
+    opacity: 0.7;
+    transition: 0.5s;
+}
+.footerNav ul li a:hover{
+    opacity: 1;
+}
+.footerBottom{
+    background-color: #000;
+    padding: 20px;
+    text-align: center;
+}
+.footerBottom p{
+    color: white;
+}
+.designer{
+    opacity: 0.7;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 400;
+    margin: 0px 5px;
+}
+@media (max-width:700px){
+    .footerNav ul{
+        flex-direction: column;
+    }
+    .footerNav ul li{
+        width: 100px;
+        text-align: center;
+        margin: 10px;
+    }
+}
